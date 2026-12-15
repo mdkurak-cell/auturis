@@ -10,11 +10,11 @@
       "name": "auturis",
       "displayName": "Auturis",
       "description": "Test a maxim, or check a rule or policy against the groups it binds. Needs the Auturis desktop app running.",
-      "version": "0.14.4",
+      "version": "0.16.0",
       "source": {
         "source": "archive",
-        "url": "https://auturis.com/plugin/auturis-plugin-0.14.4.zip",
-        "sha256": "d472a61af03e8df5a7e4e89165b7e3c996df3f05e3eefe602e0f770a7dd21643"
+        "url": "https://auturis.com/plugin/auturis-plugin-0.16.0.zip",
+        "sha256": "41169d14a510e88556530da62e2a2fd5853990683e1569e07f7d1d11e1c71b2e"
       }
     }
   ]
